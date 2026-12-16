@@ -1,16 +1,16 @@
-# 🛍️ Vrinda Store Sales Analysis Dashboard (Excel)
+# Vrinda Store Sales Analysis Dashboard (Excel)
 
 An Excel dashboard that analyzes 2022 sales for **Vrinda Store**, an online fashion retailer, to show who buys, what sells, where orders come from and how much revenue is lost to returns, cancellations and refunds.
 
 ---
 
-## 📌 Executive Summary
+## Executive Summary
 
 Using pivot tables, charts and slicers, this project turns **31,047 order lines (₹21.18M in sales)** into a one-page report covering customers, products, sales channels, states and order outcomes. The main findings: women drive about two thirds of revenue, three marketplaces bring in 80% of sales, and nearly 7% of revenue is lost to returned, cancelled and refunded orders.
 
 ---
 
-## 🎯 Key Metrics
+## Key Metrics
 
 | Metric | Value |
 |---|---|
@@ -23,7 +23,7 @@ Using pivot tables, charts and slicers, this project turns **31,047 order lines 
 
 ---
 
-## 📸 Dashboard Preview
+## Dashboard Preview
 
 ![Vrinda Store Dashboard](assets/vrinda_store_dashboard.png)
 
@@ -37,7 +37,7 @@ The dashboard contains:
 
 ---
 
-## 🔍 Key Insights
+## Key Insights
 
 1. **Women are the core customer.** Women generate **64.05%** of sales (₹13.56M) versus 35.95% for men. Adult women alone place **34.98%** of all orders, the largest single segment.
 2. **Three marketplaces dominate.** Amazon (35.51%), Myntra (23.34%) and Flipkart (21.60%) together bring in **80.45%** of sales. Ajio, Nalli, Meesho and others share the remaining ~20%.
@@ -49,7 +49,7 @@ The dashboard contains:
 
 ---
 
-## 💡 Business Recommendations
+## Business Recommendations
 
 1. **Focus marketing on adult women,** the biggest and most valuable segment, and test offers for men, who are 36% of sales.
 2. **Protect the top three marketplaces** (Amazon, Myntra, Flipkart) with strong listings and stock, and test Ajio and Meesho for growth.
@@ -60,7 +60,7 @@ The dashboard contains:
 
 ---
 
-## 🛠️ Tools and Skills Used
+## Tools and Skills Used
 
 - **Microsoft Excel (Excel for the web):** pivot tables, pivot charts, slicers, dashboard layout
 - **Data analysis:** aggregation, percentage-of-total, segmentation by gender, age group, channel, category, state and order status
@@ -68,7 +68,7 @@ The dashboard contains:
 
 ---
 
-## 🗂️ Dataset
+## Dataset
 
 Vrinda Store order data for 2022 (a practice dataset). One row per order line, with these fields:
 
@@ -86,7 +86,7 @@ Vrinda Store order data for 2022 (a practice dataset). One row per order line, w
 
 ---
 
-## ⚠️ Data Notes and Limitations
+## Data Notes and Limitations
 
 - **Sample of days, not a full year.** All orders fall on the **4th, 5th or 6th of each month** in 2022, so every month contains about three days of sales. Monthly totals compare well month to month, but the "annual" figures describe this sample, not every day of the year.
 - **"Orders" are order lines.** The dashboard counts rows, which is 31,047. There are 28,471 unique order IDs because 2,576 rows share an order ID with another item in the same order.
@@ -95,13 +95,13 @@ Vrinda Store order data for 2022 (a practice dataset). One row per order line, w
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 vrinda-store-excel-dashboard/
 ├── assets/
 │   └── vrinda_store_dashboard.png        # Dashboard screenshot
-├── data/
+├── dataset/
 │   └── Vrinda_Store_Data_Analysis.csv    # Source dataset (31,047 rows)
 ├── excel/
 │   └── Vrinda_Store_Dashboard.xlsx       # Excel workbook (pivot tables + dashboard)
@@ -118,8 +118,6 @@ vrinda-store-excel-dashboard/
 
 ---
 
-## 👤 Author
+## About Me
 
-**Afroj Ahmad Khan**
-LinkedIn: [linkedin.com/in/afroj-khan-5b32622b0](https://linkedin.com/in/afroj-khan-5b32622b0)
-GitHub: [github.com/Afrojkhan-glitch](https://github.com/Afrojkhan-glitch)
+Hi, I'm **Afroj Ahmad Khan**, an aspiring Data Analyst who enjoys building data pipelines, writing performant SQL, Pandas and Excel and turning data into business insights.
