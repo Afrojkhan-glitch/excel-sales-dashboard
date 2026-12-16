@@ -100,7 +100,7 @@ Vrinda Store order data for 2022 (a practice dataset). One row per order line, w
 ```text
 vrinda-store-excel-dashboard/
 ├── assets/
-│   └── vrinda_store_dashboard.png        # Dashboard screenshot
+│   └── excel-sales-dashboard.png        # Dashboard screenshot
 ├── dataset/
 │   └── Vrinda_Store_Data_Analysis.csv    # Source dataset (31,047 rows)
 ├── excel/
