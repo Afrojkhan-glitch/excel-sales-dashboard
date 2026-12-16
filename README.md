@@ -110,7 +110,7 @@ vrinda-store-excel-dashboard/
 
 ---
 
-## 🚀 How to Use
+## How to Use
 
 1. Download `excel/Vrinda_Store_Dashboard.xlsx` and open it in Excel.
 2. Open the **pivot table** sheet to see the dashboard.
